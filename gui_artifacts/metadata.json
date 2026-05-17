@@ -1,0 +1,41 @@
+{
+  "data_file": "C:\\Users\\DELL\\Projects\\ShearPrediction\\1-\u521d\u59cb\u6570\u636e\u5e93.xlsx",
+  "split": {
+    "test_size": 0.3,
+    "random_state": 2024
+  },
+  "feature_cols_5": [
+    "N",
+    "\u03c3n",
+    "fcu",
+    "Ak",
+    "Asm"
+  ],
+  "feature_cols_8": [
+    "N",
+    "\u03c3n",
+    "fcu",
+    "R",
+    "Ak",
+    "Asm",
+    "rf",
+    "E"
+  ],
+  "imputation_constants": {
+    "R_mean": 0.34825345622119813,
+    "rf_mode": 0.0,
+    "E_mode": 1.0
+  },
+  "primary_weights_eq4": {
+    "ExtraTrees": 0.7815,
+    "LR(OLS)": 0.2079,
+    "XGBoost": 0.0106
+  },
+  "universal_weights_eq6": {
+    "ExtraTrees": 0.6066,
+    "RF": 0.0363,
+    "LR(OLS)": 0.3284,
+    "XGBoost": 0.0287
+  },
+  "notes": "Manuscript-aligned export for GUI deployment (Primary + Universal ensembles)."
+}
